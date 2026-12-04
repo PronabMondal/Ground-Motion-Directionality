@@ -145,7 +145,4 @@ committing the raw records.
 
 ------------------------------------------------------------------------
 
-**Note:** This README describes the work documented in the project
-report. Add the actual source code, figures, and any shareable data
-files to the repository before presenting it as a fully reproducible
-code repository.
+
