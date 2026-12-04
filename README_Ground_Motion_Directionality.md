@@ -120,10 +120,6 @@ ground-motion-directionality/
     └── README.md
 ```
 
-Add only files you are permitted to share. Check the NGA-West2 database
-terms before uploading earthquake records; where redistribution is not
-permitted, provide instructions for obtaining the data instead of
-committing the raw records.
 
 ## References
 
